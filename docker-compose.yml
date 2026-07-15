@@ -1,0 +1,17 @@
+version: '3'
+services:
+
+  web:
+    image: vulnerables/web-dvwa
+    ports:
+      - "8080:80"
+    volumes:
+      - ./logs:/var/log/apache2
+
+  database:
+    image: mysql:5.7
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: companydata
+    ports:
+      - "3306:3306"
