@@ -184,41 +184,7 @@ AI_PROVIDER=ollama
 
 Other supported providers can be configured if their required API credentials are available.
 
----
 
-## Security Notice
-
-The `.env` file may contain sensitive API credentials and should **never be uploaded to GitHub or shared publicly**.
-
-The `.env.example` file should be used as the template for configuring the project.
-
----
-
-## How to Share the Project
-
-### Option 1 — GitHub
-
-Upload the project to GitHub and ensure that sensitive files such as `.env` are excluded using `.gitignore`.
-
-A user can then clone the repository and follow the installation instructions in this README.
-
-### Option 2 — ZIP File
-
-Compress the entire project folder into a `.zip` file and share it with the recipient.
-
-The recipient can extract the folder and run:
-
-```text
-setup.bat
-```
-
-followed by:
-
-```text
-run.bat
-```
-
-on Windows.
 
 
 ## Author
