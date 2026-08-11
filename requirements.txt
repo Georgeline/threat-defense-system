@@ -1,0 +1,8 @@
+langchain
+langchain-core
+langchain-anthropic
+langchain-openai
+langchain-ollama
+python-dotenv
+pydantic
+docker
